@@ -1,0 +1,45 @@
+# Seeker Strike - Security: protect captured data
+db/results.json
+db/results.js
+db/results.csv
+db/captures/
+
+# Logs directory (contains session-based IPC files)
+logs/
+*.info.json
+*.gps.json
+*.camera.json
+*.clipboard.json
+
+# Generated template files
+template/*/index.html
+template/*/error_handler.php
+template/*/info_handler.php
+template/*/result_handler.php
+template/*/camera_handler.php
+template/*/clear_handler.php
+template/*/js/location.js
+
+# KML output
+*.kml
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime
+pid
+/Seeker
+
+# OpenCode session files
+.opencode/
+seeker.txt
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
